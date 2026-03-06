@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>خدمة النقل - Volfung House</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="top-controls">
+            <button id="theme-toggle"><i class="fas fa-moon"></i> الوضع الليلي</button>
+            <button id="access-toggle"><i class="fas fa-universal-access"></i> إمكانية الوصول</button>
+        </div>
+        <nav>
+            <div class="logo">
+                <h1>Volfung House</h1>
+                <span>فندق الحيوانات الأليفة الفاخر - هونغ كونغ</span>
+            </div>
+            <ul>
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="packages.html">الباقات</a></li>
+                <li><a href="services.html">الخدمات</a></li>
+                <li><a href="gallery.html">المعرض</a></li>
+                <li><a href="transport.html" class="active">النقل</a></li>
+                <li><a href="contact.html">اتصل بنا</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1 class="page-title">خدمة النقل</h1>
+        <p class="page-subtitle">نقل آمن ومريح لحيوانك الأليف</p>
+
+        <section class="transport-info">
+            <div class="info-card">
+                <i class="fas fa-shuttle-van"></i>
+                <h3>النقل من وإلى المطار</h3>
+                <p>نوفر خدمة نقل متخصصة من مطار هونغ كونغ الدولي مباشرة إلى الفندق. سيارات مجهزة ومكيفة مع سائقين مدربين على التعامل مع الحيوانات الأليفة.</p>
+                <ul>
+                    <li><i class="fas fa-check"></i> متوفر 24/7</li>
+                    <li><i class="fas fa-check"></i> حجز مسبق مطلوب</li>
+                    <li><i class="fas fa-check"></i> السعر: 200 HKD</li>
+                </ul>
+            </div>
+
+            <div class="info-card">
+                <i class="fas fa-home"></i>
+                <h3>النقل من المنزل</h3>
+                <p>نأتي لاصطحاب حيوانك الأليف مباشرة من منزلك بكل راحة وأمان. خدمة متاحة في جميع مناطق هونغ كونغ.</p>
+                <ul>
+                    <li><i class="fas fa-check"></i> حسب المنطقة</li>
+                    <li><i class="fas fa-check"></i> مواعيد مرنة</li>
+                    <li><i class="fas fa-check"></i> السعر: يبدأ من 150 HKD</li>
+                </ul>
+            </div>
+
+            <div class="info-card">
+                <i class="fas fa-car"></i>
+                <h3>موقف السيارات</h3>
+                <p>إذا كنت تفضل إحضار حيوانك الأليف بنفسك، نوفر موقف سيارات تحت الأرض آمن ومجاني لجميع النزلاء.</p>
+                <ul>
+                    <li><i class="fas fa-check"></i> مجاني للنزلاء</li>
+                    <li><i class="fas fa-check"></i> كاميرات مراقبة</li>
+                    <li><i class="fas fa-check"></i> دخول مباشر للفندق</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="transport-booking">
+            <h2>احجز خدمة النقل</h2>
+            <form class="transport-form">
+                <div class="form-group">
+                    <label for="pickup-location">موقع الاستلام:</label>
+                    <select id="pickup-location" required>
+                        <option value="">اختر الموقع</option>
+                        <option value="airport">المطار الدولي</option>
+                        <option value="home">منزلي</option>
+                        <option value="other">آخر</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="date">التاريخ:</label>
+                    <input type="date" id="date" required>
+                </div>
+                <div class="form-group">
+                    <label for="time">الوقت:</label>
+                    <input type="time" id="time" required>
+                </div>
+                <div class="form-group">
+                    <label for="pet-name">اسم الحيوان الأليف:</label>
+                    <input type="text" id="pet-name" required>
+                </div>
+                <button type="submit" class="btn btn-primary">احجز النقل</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Volfung House - جميع الحقوق محفوظة</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <!-- تأكد من وجود هذه العناصر في كل صفحة -->
+<button id="access-toggle" aria-label="إمكانية الوصول">
+    <i class="fas fa-universal-access"></i> إمكانية الوصول
+</button>
+
+<!-- الفوتر -->
+<footer>
+    <!-- سيتم ملؤه تلقائياً بواسطة JavaScript -->
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
